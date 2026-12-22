@@ -1,7 +1,20 @@
-List Live = [
-{
-"Name": "Lal bhag",
-"Category": "Ganesh"
-"Link": "https://www.youtube.com/watch?v=6PvbVT4_EvU"
-},
+[
+  {
+    "Name": "Lalbaugcha Raja",
+    "Category": "Ganesh",
+    "Location": "Mumbai",
+    "Link": "https://www.youtube.com/watch?v=6PvbVT4_EvU"
+  },
+  {
+    "Name": "Dagdusheth Halwai Ganpati",
+    "Category": "Ganesh",
+    "Location": "Pune",
+    "Link": "https://www.youtube.com/watch?v=YOUR_VIDEO_ID"
+  },
+  {
+    "Name": "Navratri Maa Durga",
+    "Category": "Navratri",
+    "Location": "Navratri Live",
+    "Link": ""
+  }
 ]
