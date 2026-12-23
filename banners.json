@@ -1,0 +1,16 @@
+{
+  "home": {
+    "enabled": true,
+    "imageUrl": "https://your-image-url.com/home-banner.jpg",
+    "targetUrl": "https://sponsor-website.com",
+    "title": "Brand Name",
+    "subtitle": "Tap to visit"
+  },
+  "subCategory": {
+    "enabled": true,
+    "imageUrl": "https://your-image-url.com/sub-banner.jpg",
+    "targetUrl": "https://sponsor-website.com",
+    "title": "Brand Name",
+    "subtitle": "Tap to visit"
+  }
+}
