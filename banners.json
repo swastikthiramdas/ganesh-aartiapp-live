@@ -1,19 +1,17 @@
-
 {
   "home": {
     "enabled": true,
-    "imageUrl": "https://your-image-url.com/home-banner.jpg",
+    "imageUrl": "https://your-image-url.com/home-banner-1050x480.png",
     "targetUrl": "https://sponsor-website.com",
-    "title": "Brand Name",
+    "title": "Your Brand Here",
     "subtitle": "Tap to visit"
   },
   "subCategory": {
     "enabled": true,
-    "imageUrl": "https://your-image-url.com/sub-banner.jpg",
+    "imageUrl": "https://your-image-url.com/subcategory-banner-1050x480.png",
     "targetUrl": "https://sponsor-website.com",
-    "title": "Brand Name",
+    "title": "Sponsored Banner",
     "subtitle": "Tap to visit"
   }
 }
-
 // 320×100	Large Mobile Banner	Mobile //
